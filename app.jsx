@@ -20,81 +20,83 @@ const NAV = [
     children: [
       { label: 'Misión y valores', href: '#mision' },
       { label: 'Historia y equipo', href: '#historia' },
-      { label: 'Alianza Pioneer', href: '#alianza' },
+      { label: 'Alianza Pioneer-Vylor', href: '#alianza' },
+      { label: 'Calidad ISO 9001', href: '#calidad' },
     ],
   },
   {
     label: 'Servicios', href: '#servicios',
     children: [
       { label: 'Almacenamiento', href: '#almacenamiento' },
-      { label: 'Logística y transporte', href: '#logistica' },
+      { label: 'Logística y distribución', href: '#logistica' },
       { label: 'Gestión de incidencias', href: '#incidencias' },
       { label: 'Fincas especiales', href: '#fincas' },
     ],
   },
   {
-    label: 'Casos de éxito', href: '#casos',
+    label: 'Casos reales', href: '#casos',
     children: [
       { label: 'Optimización de cargas', href: '#caso-cargas' },
       { label: 'Gestión de fincas restringidas', href: '#caso-fincas' },
-      { label: 'Reducción de tiempos de entrega', href: '#caso-tiempos' },
+      { label: 'Incidencias y devoluciones', href: '#caso-incidencias' },
     ],
   },
   {
     label: 'Soporte', href: '#soporte',
     children: [
-      { label: 'FAQs técnicas', href: '#faqs' },
+      { label: 'Preguntas frecuentes', href: '#faqs' },
       { label: 'Formulario de contacto', href: '#contacto' },
       { label: 'Seguimiento de pedidos', href: '#seguimiento' },
-      { label: 'Área privada de clientes', href: '#area-privada' },
+      { label: 'Atención directa', href: '#atencion-directa' },
     ],
   },
 ];
 
 const VALUES = [
-  { n: '01', t: 'Fiabilidad', d: 'Lo que se promete, se entrega: variedad, calibre y plazo. La operativa del cliente depende de ello.' },
-  { n: '02', t: 'Trazabilidad', d: 'Cada lote con origen, certificado y número de seguimiento verificable de principio a fin.' },
-  { n: '03', t: 'Cercanía', d: 'Equipo estable y pequeño. Tratas siempre con la misma persona, campaña tras campaña.' },
-  { n: '04', t: 'Conocimiento técnico', d: 'Asesoramiento real sobre variedad, dosis y manejo, no argumentario comercial.' },
+  { n: '01', t: 'Precisión operativa', d: 'Cada movimiento se registra y cada lote mantiene su identidad desde la recepción hasta la entrega.' },
+  { n: '02', t: 'Fiabilidad', d: 'Coordinamos cada operación para que el producto llegue correctamente y dentro del plazo previsto.' },
+  { n: '03', t: 'Cercanía', d: 'Ofrecemos atención directa y una comunicación ágil para dar una respuesta concreta.' },
+  { n: '04', t: 'Adaptabilidad', d: 'Gestionamos urgencias, cambios, incidencias y entregas con condiciones especiales de acceso.' },
+  { n: '05', t: 'Mejora continua', d: 'Analizamos procesos e incidencias para reducir errores y anticiparnos a cada campaña.' },
 ];
 
 const HISTORIA = [
-  { year: '1987', title: 'Fundación en Aranjuez', body: 'Nace como almacén de distribución para los agricultores de la vega del Tajo.', confirm: true },
-  { year: '199X', title: 'Ampliación de almacén', body: 'Crecimiento de la capacidad de almacenamiento y de la flota de reparto.', confirm: true },
-  { year: '20XX', title: 'Alianza con Pioneer', body: 'Acuerdo de distribución con la multinacional de semillas (fecha y alcance por confirmar).', confirm: true },
-  { year: '20XX', title: 'Certificación ISO', body: 'Implantación del sistema de gestión de calidad / medioambiental (norma y nº por confirmar).', confirm: true },
-  { year: 'Hoy', title: 'Equipo y cobertura', body: 'Servicio a cooperativas, viveros, ayuntamientos y agricultores profesionales en el centro peninsular.' },
+  { year: '1983', title: 'Nace Sugarma', body: 'Comenzamos nuestra actividad vinculados al almacenamiento y la distribución para el sector agrícola.' },
+  { year: 'Evolución', title: 'Especialización y crecimiento', body: 'Ampliamos nuestra capacidad operativa y desarrollamos procedimientos específicos para la gestión y distribución de semillas.' },
+  { year: 'Pioneer', title: 'Colaboración con Pioneer', body: 'Consolidamos nuestro trabajo para Pioneer, integrando experiencia logística con las exigencias de una marca de referencia.' },
+  { year: 'Calidad', title: 'Certificación ISO 9001', body: 'Nuestro sistema de gestión de la calidad obtiene la certificación ISO 9001, orientada al control de procesos y la mejora continua.' },
+  { year: 'Vylor', title: 'Una nueva etapa', body: 'Nos preparamos para acompañar la evolución de Pioneer hacia su nueva denominación, manteniendo la misma especialización y calidad de servicio.', confirm: true },
 ];
 
 const SERVICIOS = [
   {
     id: 'almacenamiento', label: 'Almacenamiento',
-    desc: 'Almacén acondicionado para semilla y producto agrícola, con control de condiciones y rotación de stock por campaña.',
-    points: ['Naves acondicionadas y secas', 'Control de lote y caducidad', 'Stock asegurado fuera de campaña'],
+    desc: 'Gestionamos la recepción, ubicación, conservación y preparación del producto con procedimientos orientados a preservar su calidad.',
+    points: ['Identificación y control de lotes', 'Gestión y rotación de existencias', 'Preparación de pedidos y trazabilidad'],
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 21V9l9-6 9 6v12"/><path d="M3 21h18"/><path d="M9 21v-6h6v6"/><path d="M9 12h6"/></svg>
     ),
   },
   {
-    id: 'logistica', label: 'Logística y transporte',
-    desc: 'Flota propia y partners de confianza para entregas paletizadas dentro de la zona de cobertura, con planificación por ruta.',
-    points: ['Entregas en 24–72 h en zona', 'Reparto paletizado y a granel', 'Planificación por campaña'],
+    id: 'logistica', label: 'Logística y distribución',
+    desc: 'Coordinamos el transporte desde el almacén hasta cada punto de entrega según las necesidades del pedido y la campaña.',
+    points: ['Planificación de rutas y entregas', 'Coordinación con transportistas', 'Seguimiento y confirmación de entrega'],
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="1" y="6" width="14" height="11" rx="1"/><path d="M15 9h4l3 4v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
     ),
   },
   {
     id: 'incidencias', label: 'Gestión de incidencias',
-    desc: 'Protocolo de resolución ágil ante roturas de stock, desvíos de entrega o no conformidades de lote, con técnico asignado.',
-    points: ['Técnico de cuenta asignado', 'Resolución y reposición rápida', 'Registro y trazabilidad del caso'],
+    desc: 'Actuamos ante errores de pedido, entregas fallidas, daños en transporte o devoluciones, documentando cada caso hasta su resolución.',
+    points: ['Evaluación de la incidencia', 'Coordinación de la solución', 'Seguimiento hasta el cierre'],
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M10.3 3.6 1.8 18a2 2 0 0 0 1.7 3h17a2 2 0 0 0 1.7-3L13.7 3.6a2 2 0 0 0-3.4 0Z"/><path d="M12 9v4M12 17h.01"/></svg>
     ),
   },
   {
-    id: 'fincas', label: 'Fincas especiales',
-    desc: 'Suministro y servicio a fincas con requisitos específicos: producción ecológica, semilla certificada o condiciones de acceso particulares.',
-    points: ['Producción ecológica y certificada', 'Variedades a medida del terreno', 'Suministro recurrente programado'],
+    id: 'fincas', label: 'Entregas de acceso especial',
+    desc: 'Preparamos soluciones para destinos con restricciones de acceso, horarios concretos o necesidades particulares de descarga.',
+    points: ['Coordinación previa del acceso', 'Adaptación a horarios y protocolos', 'Confirmación y registro de recepción'],
     icon: (
       <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><path d="M3 20h18"/><path d="M5 20V9l4-3 4 3v11"/><path d="M13 20v-6l4-3 2 1.5V20"/><path d="M8 12h.01M8 15h.01"/></svg>
     ),
@@ -104,37 +106,37 @@ const SERVICIOS = [
 const CASOS = [
   {
     id: 'caso-cargas', tag: 'Optimización de cargas',
-    metric: '–XX%', metricLabel: 'coste por palet transportado',
-    title: 'Optimización de cargas para una cooperativa',
-    body: 'Replanificación de rutas y consolidación de pedidos para reducir viajes en vacío durante la campaña de siembra.',
+    metric: '01', metricLabel: 'campañas de alta demanda',
+    title: 'Más volumen, la misma continuidad',
+    body: 'Cuando aumenta el volumen, planificamos cargas, rutas y prioridades para aprovechar mejor los recursos y mantener el servicio.',
   },
   {
     id: 'caso-fincas', tag: 'Gestión de fincas restringidas',
-    metric: 'XX', metricLabel: 'fincas con acceso restringido servidas',
-    title: 'Suministro a fincas de acceso restringido',
-    body: 'Coordinación de entregas en explotaciones con ventanas y permisos de acceso limitados, cumpliendo plazos de siembra.',
+    metric: '02', metricLabel: 'destinos con acceso restringido',
+    title: 'Cada acceso, planificado',
+    body: 'Coordinamos previamente la entrega, revisamos las condiciones de entrada y adaptamos el transporte a cada explotación.',
   },
   {
-    id: 'caso-tiempos', tag: 'Reducción de tiempos de entrega',
-    metric: 'XX h', metricLabel: 'plazo medio de entrega en zona',
-    title: 'Reducción de tiempos de entrega',
-    body: 'Stock anticipado y rutas dedicadas en plena temporada para garantizar la semilla en campo cuando se necesita.',
+    id: 'caso-incidencias', tag: 'Incidencias y devoluciones',
+    metric: '03', metricLabel: 'seguimiento hasta el cierre',
+    title: 'Una respuesta coordinada',
+    body: 'Centralizamos la información, documentamos cada caso y coordinamos a las partes para reducir los tiempos de respuesta.',
   },
 ];
 
 const FAQS = [
-  { q: '¿Vendéis a particulares?', a: 'No. Sugarma es distribuidor mayorista B2B. Trabajamos con cooperativas, viveros, agricultores profesionales, ayuntamientos y estudios de paisajismo, previa acreditación de datos fiscales.' },
-  { q: '¿Cuál es el pedido mínimo?', a: 'Desde 250 € en producto hortícola y de flor. Sin mínimo en cereales y forrajes a granel. Las condiciones definitivas se confirman en el alta de cuenta.' },
-  { q: '¿Qué plazo de entrega ofrecéis?', a: 'Entre 24 y 72 h dentro de la zona de cobertura habitual (Madrid, Castilla–La Mancha y limítrofes). Fuera de zona, plazo y portes bajo consulta.' },
-  { q: '¿La semilla está certificada?', a: 'Sí. Trabajamos con semilla certificada e inscrita, con pasaporte fitosanitario cuando aplica y trazabilidad por lote. Los certificados se entregan con el pedido.' },
-  { q: '¿Cómo funciona la alianza con Pioneer?', a: 'Distribuimos variedades de la multinacional dentro de nuestra zona. El alcance concreto del acuerdo está pendiente de confirmar con datos y fechas oficiales.' },
-  { q: '¿Cómo doy de alta mi cuenta profesional?', a: 'A través del formulario de contacto, aportando CIF y datos fiscales. Tras la primera operación se puede habilitar línea de crédito y acceso al área privada.' },
+  { q: '¿Con qué marca trabaja Sugarma?', a: 'Sugarma trabaja para Pioneer, marca que próximamente pasará a denominarse Vylor. Durante la transición mantendremos la continuidad del servicio y la atención habitual.' },
+  { q: '¿Desde cuándo desarrolla su actividad Sugarma?', a: 'Sugarma existe desde 1983. Son más de cuatro décadas de experiencia vinculada al almacenamiento, la logística y la distribución en el sector agrícola.' },
+  { q: '¿Cuenta Sugarma con certificación de calidad?', a: 'Sí. Nuestro sistema de gestión de la calidad está certificado conforme a la norma ISO 9001.' },
+  { q: '¿Cómo se gestiona una incidencia o devolución?', a: 'Indica el número de pedido o albarán, el producto afectado y una breve descripción. Registraremos el caso y realizaremos su seguimiento hasta el cierre.' },
+  { q: '¿Podéis entregar en fincas con acceso especial?', a: 'Sí. Organizamos entregas con acceso restringido, ventanas horarias u otros protocolos específicos. Conviene comunicar estas condiciones al solicitar el servicio.' },
+  { q: '¿Cómo puedo consultar el estado de un pedido?', a: 'Contacta con nuestro equipo indicando el número de pedido o albarán. Te facilitaremos la información disponible sobre su preparación o entrega.' },
 ];
 
-const TESTIMONIALS = [
-  { quote: 'Trabajamos con Sugarma desde hace varias campañas. La fiabilidad del calibre y la respuesta en plena temporada los hace insustituibles.', who: 'Mateo Ruiz', role: 'Responsable de compras · Cooperativa La Vega' },
-  { quote: 'Para un vivero, la trazabilidad y los plazos son innegociables. Sugarma entrega lo prometido, lote a lote.', who: 'Carmen Iglesias', role: 'Directora · Vivero El Olivar' },
-  { quote: 'Su servicio logístico y el asesoramiento técnico son reales, no comerciales. Resuelven incidencias rápido.', who: 'Javier Soto', role: 'Ingeniero agrónomo · Paisajismo Soto' },
+const QUALITY_ITEMS = [
+  { n: '01', title: 'Procedimientos definidos', body: 'Organizamos el trabajo con criterios comunes para mantener el control de cada operación.' },
+  { n: '02', title: 'Control y aprendizaje', body: 'Medimos los resultados y analizamos las incidencias para convertirlas en mejoras de proceso.' },
+  { n: '03', title: 'Servicio fiable', body: 'La orientación al cliente y la mejora continua guían cada fase de nuestra operativa.' },
 ];
 
 // =====================================================================
@@ -169,11 +171,8 @@ function Header() {
         </nav>
 
         <div className="nav-cta">
-          <a href="#area-privada" className="btn btn-secondary">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-            Área privada
-          </a>
-          <a href="#contacto" className="btn btn-primary">Solicitar presupuesto <span className="arr">→</span></a>
+          <a href="#seguimiento" className="btn btn-secondary">Consultar pedido</a>
+          <a href="#contacto" className="btn btn-primary">Contactar <span className="arr">→</span></a>
           <button className="menu-toggle" aria-label="Menú" onClick={() => setMobileOpen(!mobileOpen)}>
             <span></span>
           </button>
@@ -195,8 +194,8 @@ function Header() {
           </div>
         ))}
         <div className="m-actions">
-          <a href="#area-privada" className="btn btn-secondary" onClick={() => setMobileOpen(false)}>Área privada</a>
-          <a href="#contacto" className="btn btn-primary" onClick={() => setMobileOpen(false)}>Solicitar presupuesto</a>
+          <a href="#seguimiento" className="btn btn-secondary" onClick={() => setMobileOpen(false)}>Consultar pedido</a>
+          <a href="#contacto" className="btn btn-primary" onClick={() => setMobileOpen(false)}>Contactar</a>
         </div>
       </div>
     </header>
@@ -209,9 +208,9 @@ function Notice() {
       <div className="container">
         <div className="left">
           <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 8v4M12 16h.01"/></svg>
-          <span><strong>Distribuidor mayorista B2B</strong> · Almacenamiento, logística y distribución agrícola.</span>
+          <span><strong>Logística de semillas desde 1983</strong> · Precisión, trazabilidad y atención directa.</span>
         </div>
-        <a href="#contacto" className="hide-sm">¿Eres profesional? Solicita alta de cuenta →</a>
+        <a href="#contacto" className="hide-sm">Hablemos de tu operativa →</a>
       </div>
     </div>
   );
@@ -224,30 +223,30 @@ function Hero({ variant }) {
   const meta = (
     <div className="hero-meta">
       <div>
-        <div className="num"><M note="fundación por confirmar">+38 años</M></div>
-        <div className="lbl">Distribuyendo desde 1987</div>
+        <div className="num">Desde 1983</div>
+        <div className="lbl">Más de cuatro décadas de experiencia</div>
       </div>
       <div>
-        <div className="num"><M note="m² por confirmar">3.200 m²</M></div>
-        <div className="lbl">Almacén en Aranjuez</div>
+        <div className="num">ISO 9001</div>
+        <div className="lbl">Sistema de gestión de la calidad</div>
       </div>
       <div>
-        <div className="num"><M note="dato por confirmar">+850</M></div>
-        <div className="lbl">Clientes profesionales activos</div>
+        <div className="num">Trazabilidad</div>
+        <div className="lbl">En cada operación</div>
       </div>
     </div>
   );
 
   const inner = (
     <div>
-      <span className="eyebrow">Aranjuez · Madrid · Desde 1987</span>
-      <h1>Almacenamiento, logística y <em>distribución agrícola</em></h1>
+      <span className="eyebrow">Logística y distribución de semillas desde 1983</span>
+      <h1>Cada semilla, en el <em>lugar correcto</em></h1>
       <p className="hero-sub">
-        Distribuidor mayorista de semilla y producto agrícola en Aranjuez. Servicio integral para profesionales: almacenamiento, transporte, gestión de incidencias y suministro a fincas especiales. Distribuidor aliado de <strong>Pioneer</strong>.
+        Gestionamos el almacenamiento, la logística y la distribución de semillas con precisión, trazabilidad y atención directa. Trabajamos para <strong>Pioneer</strong>, próximamente Vylor, desde la entrada en almacén hasta la entrega.
       </p>
       <div className="hero-ctas">
-        <a href="#contacto" className={variant === 'fullbleed' ? 'btn btn-amber' : 'btn btn-primary'}>Solicitar presupuesto <span className="arr">→</span></a>
-        <a href="#servicios" className="btn btn-secondary" style={variant === 'fullbleed' ? { background: 'rgba(255,255,255,.1)', color: 'var(--bg)', borderColor: 'rgba(255,255,255,.3)' } : {}}>Ver servicios</a>
+        <a href="#servicios" className={variant === 'fullbleed' ? 'btn btn-amber' : 'btn btn-primary'}>Conoce nuestros servicios <span className="arr">→</span></a>
+        <a href="#contacto" className="btn btn-secondary" style={variant === 'fullbleed' ? { background: 'rgba(255,255,255,.1)', color: 'var(--bg)', borderColor: 'rgba(255,255,255,.3)' } : {}}>Contacta con nosotros</a>
       </div>
       {meta}
     </div>
@@ -257,7 +256,7 @@ function Hero({ variant }) {
     <section className="hero" data-variant={variant} id="inicio">
       {variant === 'fullbleed' ? (
         <div className="hero-bleed">
-          <img src="assets/almacen-exterior.webp" alt="Almacén Sugarma en Aranjuez" />
+          <img src="assets/almacen-exterior.webp" alt="Exterior del almacén de Sugarma" />
           <div className="container">
             <div className="hero-grid reveal">{inner}</div>
           </div>
@@ -269,15 +268,15 @@ function Hero({ variant }) {
             {variant !== 'editorial' && (
               <div className="hero-image reveal">
                 <img src="assets/almacen-interior.webp" alt="Interior del almacén Sugarma con palets de semilla y camión de carga" />
-                <div className="hero-stamp">Almacén · Aranjuez (Madrid)</div>
-                <div className="hero-badge">Mayorista<span className="yr">B2B</span>desde 1987</div>
+                <div className="hero-stamp">Almacenamiento · logística · distribución</div>
+                <div className="hero-badge">Semillas<span className="yr">1983</span>trazabilidad</div>
               </div>
             )}
           </div>
           {variant === 'editorial' && (
             <div className="hero-image reveal" style={{ marginTop: 56 }}>
               <img src="assets/almacen-interior.webp" alt="Interior del almacén Sugarma" />
-              <div className="hero-badge">Mayorista<span className="yr">B2B</span>desde 1987</div>
+              <div className="hero-badge">Semillas<span className="yr">1983</span>trazabilidad</div>
             </div>
           )}
         </div>
@@ -296,9 +295,9 @@ function Quienes() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow amber">Quiénes somos</span>
-            <h2 style={{ marginTop: 16 }}>Surtiendo de semilla y servicio a la huerta de Aranjuez desde 1987.</h2>
+            <h2 style={{ marginTop: 16 }}>Más de cuatro décadas siendo el eslabón que no se rompe.</h2>
           </div>
-          <p>Nacimos como almacén de distribución para los agricultores de la vega del Tajo. Hoy somos un operador integral de semilla y logística agrícola para el cliente profesional del centro peninsular.</p>
+          <p>Nacimos en 1983 para hacer que cada semilla llegue donde debe, cuando debe y en las condiciones adecuadas.</p>
         </div>
 
         {/* Misión y valores */}
@@ -307,7 +306,7 @@ function Quienes() {
           <div className="mision-statement">
             <span className="eyebrow">Misión y valores</span>
             <p className="mision-quote">
-              "Distribuimos semilla y servicio, pero lo que vendemos es certeza: que lo que pides sea exactamente lo que llega a tu campo, a tiempo."
+              No entendemos la logística como un simple traslado: protegemos el producto, mantenemos su identidad, coordinamos cada movimiento y ofrecemos información fiable durante todo el proceso.
             </p>
           </div>
           <div className="values">
@@ -326,14 +325,14 @@ function Quienes() {
           <div className="historia-head">
             <span className="eyebrow">Historia y equipo</span>
             <h3>Una trayectoria de cuatro décadas</h3>
-            <p>Equipo pequeño y estable, con conocimiento técnico de cada variedad y de cada finca de la zona. <M note="fechas y datos por confirmar">Las fechas y los hitos están pendientes de confirmar con datos oficiales.</M></p>
+            <p>Una evolución basada en la experiencia, la capacidad operativa y el conocimiento de las necesidades reales de cada campaña.</p>
           </div>
           <ol className="timeline">
             {HISTORIA.map((h, i) => (
               <li key={i} className={h.confirm ? 'tl-item confirm' : 'tl-item'}>
                 <div className="tl-year">{h.year}</div>
                 <div className="tl-body">
-                  <h4>{h.title}{h.confirm && <i className="tl-flag">por confirmar</i>}</h4>
+                  <h4>{h.title}{h.confirm && <i className="tl-flag">comunicación oficial por validar</i>}</h4>
                   <p>{h.body}</p>
                 </div>
               </li>
@@ -354,28 +353,28 @@ function Alianza() {
       <div className="container">
         <div className="alianza-grid reveal">
           <div className="alianza-main">
-            <span className="eyebrow">Alianza estratégica</span>
-            <h2>Distribuidor aliado de <span className="pioneer-word">Pioneer</span></h2>
+            <span className="eyebrow">Pioneer, próximamente Vylor</span>
+            <h2>Una colaboración construida sobre la <span className="pioneer-word">especialización</span></h2>
             <p>
-              Colaboramos con la multinacional de semillas para acercar su catálogo de variedades al agricultor profesional de nuestra zona, sumando su I+D a nuestra capacidad de almacenamiento y reparto.
+              Sugarma trabaja para Pioneer en la gestión logística y distribución de sus semillas. Esta colaboración une el conocimiento de una marca de referencia con nuestra experiencia operativa, cercanía y capacidad de respuesta.
             </p>
             <div className="alianza-facts">
               <div className="fact">
-                <div className="fact-num"><M note="año por confirmar">20XX</M></div>
-                <div className="fact-lbl">Inicio de la colaboración</div>
+                <div className="fact-num">Experiencia</div>
+                <div className="fact-lbl">Conocimiento operativo especializado</div>
               </div>
               <div className="fact">
-                <div className="fact-num"><M note="alcance por confirmar">Centro peninsular</M></div>
-                <div className="fact-lbl">Zona de distribución acordada</div>
+                <div className="fact-num">Continuidad</div>
+                <div className="fact-lbl">La misma dedicación durante la transición</div>
               </div>
               <div className="fact">
-                <div className="fact-num"><M note="nº variedades por confirmar">+XX</M></div>
-                <div className="fact-lbl">Variedades Pioneer en catálogo</div>
+                <div className="fact-num">Compromiso</div>
+                <div className="fact-lbl">Calidad, trazabilidad y servicio</div>
               </div>
             </div>
             <p className="alianza-note">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4M12 8h.01"/></svg>
-              Datos, fechas y alcance del acuerdo pendientes de confirmar con documentación oficial.
+              La fórmula oficial y la fecha de la transición a Vylor deben validarse antes de publicar.
             </p>
           </div>
 
@@ -385,15 +384,15 @@ function Alianza() {
                 <span className="logo-text">PIONEER</span>
                 <span className="logo-tag">[logo oficial · por confirmar]</span>
               </div>
-              <p>Multinacional de semillas · partner de distribución</p>
+              <p>Marca para la que Sugarma presta servicios de logística y distribución</p>
             </div>
             <div className="badge-card iso-card">
               <div className="iso-seal">
                 <svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
               </div>
               <div>
-                <strong>Certificación ISO <M note="norma y nº por confirmar">9001 / 14001</M></strong>
-                <p>Sistema de gestión de calidad y medioambiente</p>
+                <strong>Certificación ISO 9001</strong>
+                <p>Sistema de gestión de la calidad</p>
               </div>
             </div>
           </div>
@@ -413,9 +412,9 @@ function Servicios() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow">Servicios</span>
-            <h2 style={{ marginTop: 16 }}>Un operador integral, no solo un proveedor de semilla</h2>
+            <h2 style={{ marginTop: 16 }}>Una gestión integral, desde el almacén hasta el destino</h2>
           </div>
-          <p>Cubrimos toda la cadena: del almacén acondicionado a la entrega en campo, con protocolo de incidencias y atención a fincas con requisitos especiales.</p>
+          <p>Cubrimos las fases esenciales de la operativa para que cada campaña avance con seguridad, continuidad y control.</p>
         </div>
 
         <div className="serv-grid">
@@ -437,21 +436,16 @@ function Servicios() {
           ))}
         </div>
 
-        {/* Cobertura */}
+        {/* Coordinación de entregas */}
         <div className="cobertura reveal">
-          <div className="map-wrap">
-            <SpainMap />
-            <div className="map-legend">
-              <span><span className="dot" style={{ background: 'var(--amber)' }}></span>Sede · Aranjuez</span>
-              <span><span className="dot" style={{ background: 'var(--green)' }}></span>Provincias servidas regularmente</span>
-              <span><span className="dot" style={{ background: 'var(--line-2)' }}></span>Resto península · bajo consulta</span>
-            </div>
+          <div className="coverage-photo">
+            <img src="assets/camion-carga.webp" alt="Preparación de una expedición de semillas" />
           </div>
           <div className="cobertura-text">
-            <span className="eyebrow amber">Zona de cobertura</span>
-            <h3>Centro peninsular y Levante</h3>
-            <p>Servicio regular en Madrid, Castilla–La Mancha, Extremadura y Comunidad Valenciana. Entregas paletizadas en 24–72 h dentro de zona; para envíos puntuales fuera de cobertura, consultar plazo y portes.</p>
-            <a href="#contacto" className="btn btn-primary">¿Servís mi provincia? <span className="arr">→</span></a>
+            <span className="eyebrow amber">Cada entrega, coordinada</span>
+            <h3>Del almacén al destino acordado</h3>
+            <p>Planificamos rutas y cargas, coordinamos a los transportistas y hacemos seguimiento de cada expedición. Para destinos con restricciones, revisamos previamente el acceso, los horarios y la descarga.</p>
+            <a href="#contacto" className="btn btn-primary">Cuéntanos tu necesidad <span className="arr">→</span></a>
           </div>
         </div>
       </div>
@@ -505,16 +499,16 @@ function Casos() {
       <div className="container">
         <div className="section-head reveal">
           <div>
-            <span className="eyebrow">Casos de éxito</span>
-            <h2 style={{ marginTop: 16 }}>Resultados medibles en operativa real</h2>
+            <span className="eyebrow">Nuestra respuesta ante cada reto</span>
+            <h2 style={{ marginTop: 16 }}>Problemas reales. Soluciones concretas.</h2>
           </div>
-          <p>Casos representativos del tipo de problema que resolvemos. <M note="métricas reales por aportar">Las cifras son ejemplos a sustituir por datos reales y verificables.</M></p>
+          <p>Estos escenarios explican cómo organizamos la respuesta operativa, sin atribuir resultados o métricas que todavía no estén acreditados.</p>
         </div>
         <div className="casos-grid">
           {CASOS.map((c, i) => (
             <article id={c.id} key={c.id} className="caso-card reveal" style={{ transitionDelay: `${i * 90}ms` }}>
               <span className="caso-tag">{c.tag}</span>
-              <div className="caso-metric"><M note="dato real por aportar">{c.metric}</M></div>
+              <div className="caso-metric">{c.metric}</div>
               <div className="caso-metric-lbl">{c.metricLabel}</div>
               <h3>{c.title}</h3>
               <p>{c.body}</p>
@@ -528,32 +522,26 @@ function Casos() {
 }
 
 // =====================================================================
-// Testimonios
+// Calidad ISO 9001
 // =====================================================================
-function Testimonials() {
+function Calidad() {
   return (
-    <section className="testimonials">
+    <section className="testimonials" id="calidad">
       <div className="container">
         <div className="section-head reveal">
           <div>
-            <span className="eyebrow">Quienes confían</span>
-            <h2 style={{ marginTop: 16 }}>Profesionales que repiten campaña tras campaña.</h2>
+            <span className="eyebrow">Calidad ISO 9001</span>
+            <h2 style={{ marginTop: 16 }}>Calidad que se demuestra en cada proceso</h2>
           </div>
-          <p>Cooperativas, viveros, ayuntamientos y estudios de paisajismo cuya operativa depende de que todo llegue a tiempo y como se pidió. <M note="testimonios reales por recopilar">Testimonios de ejemplo.</M></p>
+          <p>Nuestro sistema de gestión de la calidad certificado refleja el compromiso con el control de la operativa, la satisfacción del cliente y la mejora continua.</p>
         </div>
         <div className="test-grid">
-          {TESTIMONIALS.map((t, i) => (
-            <figure className="test reveal" key={t.who} style={{ transitionDelay: `${i * 100}ms` }}>
-              <div className="mark">"</div>
-              <blockquote>{t.quote}</blockquote>
-              <figcaption>
-                <div className="avatar">{t.who.split(' ').map(s => s[0]).slice(0, 2).join('')}</div>
-                <div>
-                  <div className="who">{t.who}</div>
-                  <div className="role">{t.role}</div>
-                </div>
-              </figcaption>
-            </figure>
+          {QUALITY_ITEMS.map((item, i) => (
+            <article className="test quality-card reveal" key={item.n} style={{ transitionDelay: `${i * 100}ms` }}>
+              <div className="mark">{item.n}</div>
+              <h3>{item.title}</h3>
+              <p>{item.body}</p>
+            </article>
           ))}
         </div>
       </div>
@@ -562,17 +550,11 @@ function Testimonials() {
 }
 
 // =====================================================================
-// Soporte — FAQs + Seguimiento de pedidos + Área privada
+// Soporte — Preguntas frecuentes + consulta de pedidos + atención directa
 // =====================================================================
 function Soporte() {
   const [open, setOpen] = useState(0);
   const [tracking, setTracking] = useState('');
-  const [trackResult, setTrackResult] = useState(null);
-
-  const doTrack = (e) => {
-    e.preventDefault();
-    if (tracking.trim()) setTrackResult(tracking.trim().toUpperCase());
-  };
 
   return (
     <section className="soporte" id="soporte">
@@ -580,15 +562,15 @@ function Soporte() {
         <div className="section-head reveal">
           <div>
             <span className="eyebrow amber">Soporte</span>
-            <h2 style={{ marginTop: 16 }}>Resolvemos antes, durante y después del pedido</h2>
+            <h2 style={{ marginTop: 16 }}>Tu pedido, atendido en todo momento</h2>
           </div>
-          <p>Preguntas técnicas frecuentes, seguimiento de tu pedido y acceso a tu área privada de cliente.</p>
+          <p>Respondemos a consultas sobre pedidos, entregas, devoluciones e incidencias con atención directa.</p>
         </div>
 
         <div className="soporte-grid">
           {/* FAQs */}
           <div id="faqs" className="faq reveal">
-            <h3 className="block-title">FAQs técnicas</h3>
+            <h3 className="block-title">Preguntas frecuentes</h3>
             <div className="faq-list">
               {FAQS.map((f, i) => (
                 <div className={`faq-item ${open === i ? 'open' : ''}`} key={i}>
@@ -609,33 +591,25 @@ function Soporte() {
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="1" y="6" width="14" height="11" rx="1"/><path d="M15 9h4l3 4v4h-7"/><circle cx="6" cy="18" r="2"/><circle cx="18" cy="18" r="2"/></svg>
               </div>
               <h4>Seguimiento de pedidos</h4>
-              <p>Introduce tu número de albarán o pedido para consultar el estado de la entrega.</p>
-              <form className="track-form" onSubmit={doTrack}>
-                <input type="text" value={tracking} onChange={e => setTracking(e.target.value)} placeholder="Ej. SUG-2026-0148" aria-label="Número de pedido" />
-                <button type="submit" className="btn btn-primary">Consultar</button>
-              </form>
-              {trackResult && (
-                <div className="track-result">
-                  <div className="track-row"><span className="track-dot done"></span> Pedido <strong>{trackResult}</strong> recibido</div>
-                  <div className="track-row"><span className="track-dot done"></span> En preparación en almacén</div>
-                  <div className="track-row"><span className="track-dot now"></span> En reparto · entrega estimada <M note="demo">24–48 h</M></div>
-                  <p className="track-note">Vista de demostración. Conectar con el sistema real de pedidos.</p>
-                </div>
-              )}
+              <p>Facilítanos el número de albarán o pedido y nuestro equipo te ofrecerá la información disponible.</p>
+              <div className="track-form">
+                <input type="text" value={tracking} onChange={e => setTracking(e.target.value)} placeholder="Número de pedido o albarán" aria-label="Número de pedido" />
+                <a href="#contacto" className="btn btn-primary">Consultar</a>
+              </div>
+              <p className="track-note">La consulta se completa con atención del equipo; la web no muestra estados automáticos.</p>
             </div>
 
-            {/* Área privada */}
-            <div id="area-privada" className="side-card area-card reveal">
+            {/* Atención directa */}
+            <div id="atencion-directa" className="side-card area-card reveal">
               <div className="side-icon">
                 <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.5" strokeLinecap="round" strokeLinejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
               </div>
-              <h4>Área privada de clientes</h4>
-              <p>Consulta histórico de pedidos, descarga facturas y certificados de lote, y repite compras habituales.</p>
+              <h4>Atención directa</h4>
+              <p>Para resolver una entrega, devolución o incidencia, indícanos la referencia y una breve descripción.</p>
               <div className="area-actions">
-                <a href="#" className="btn btn-primary">Acceder</a>
-                <a href="#contacto" className="btn btn-secondary">Solicitar acceso</a>
+                <a href="#contacto" className="btn btn-primary">Contactar con soporte</a>
               </div>
-              <p className="area-note">Funcionalidad de cliente · pendiente de implementar.</p>
+              <p className="area-note">Una persona del equipo revisará la consulta y coordinará la respuesta.</p>
             </div>
           </div>
         </div>
@@ -648,149 +622,107 @@ function Soporte() {
 // Contacto (Formulario de contacto)
 // =====================================================================
 function Contact() {
-  const [form, setForm] = useState({ empresa: '', cif: '', persona: '', email: '', telefono: '', tipo: '', mensaje: '', acepta: false });
+  const [form, setForm] = useState({ nombre: '', empresa: '', email: '', telefono: '', pedido: '', tipo: '', mensaje: '', acepta: false });
   const [errors, setErrors] = useState({});
   const [sent, setSent] = useState(false);
-  const set = (k, v) => setForm(f => ({ ...f, [k]: v }));
-
-  const validate = () => {
-    const e = {};
-    if (!form.empresa.trim()) e.empresa = 'Indica el nombre de la empresa';
-    if (!form.cif.trim()) e.cif = 'CIF requerido';
-    if (!form.persona.trim()) e.persona = 'Persona de contacto requerida';
-    if (!/^\S+@\S+\.\S+$/.test(form.email)) e.email = 'Email no válido';
-    if (!form.tipo) e.tipo = 'Selecciona el tipo de cliente';
-    if (!form.acepta) e.acepta = 'Debes aceptar la política de privacidad';
-    setErrors(e);
-    return Object.keys(e).length === 0;
+  const set = (key, value) => setForm(current => ({ ...current, [key]: value }));
+  const submit = (event) => {
+    event.preventDefault();
+    const nextErrors = {};
+    if (!form.nombre.trim()) nextErrors.nombre = 'Indica tu nombre';
+    if (!/^\S+@\S+\.\S+$/.test(form.email)) nextErrors.email = 'Correo electrónico no válido';
+    if (!form.tipo) nextErrors.tipo = 'Selecciona el tipo de consulta';
+    if (!form.acepta) nextErrors.acepta = 'Debes aceptar la política de privacidad';
+    setErrors(nextErrors);
+    if (Object.keys(nextErrors).length === 0) setSent(true);
   };
-  const submit = (ev) => { ev.preventDefault(); if (validate()) setSent(true); };
 
   return (
     <section className="contact" id="contacto">
       <div className="container">
         <div className="section-head reveal">
           <div>
-            <span className="eyebrow">Formulario de contacto</span>
-            <h2 style={{ marginTop: 16 }}>Solicita presupuesto o alta de cuenta profesional.</h2>
+            <span className="eyebrow">Contacto</span>
+            <h2 style={{ marginTop: 16 }}>Hablemos de tu operativa</h2>
           </div>
-          <p>Respondemos en menos de 24 h laborables. Si es urgente, llámanos o escríbenos por WhatsApp Business.</p>
+          <p>Si necesitas información sobre un pedido, una entrega o nuestros servicios, envíanos tu consulta y la estudiaremos.</p>
         </div>
 
         <div className="contact-grid">
           <div className="reveal">
             <div className="info-card">
-              <h3>Almacén · Aranjuez (Madrid)</h3>
-              <div className="info-row">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-7 8-13a8 8 0 1 0-16 0c0 6 8 13 8 13Z"/><circle cx="12" cy="9" r="3"/></svg>
-                <div>
-                  <div className="lbl">Dirección</div>
-                  <div className="val"><M note="dirección exacta por confirmar">Polígono Industrial · 28300 Aranjuez, Madrid</M></div>
-                </div>
-              </div>
-              <div className="info-row">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.37 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.33 1.85.57 2.81.7A2 2 0 0 1 22 16.92Z"/></svg>
-                <div>
-                  <div className="lbl">Teléfono</div>
-                  <div className="val"><M note="teléfono real por confirmar"><a href="tel:+34918000000">918 000 000</a></M></div>
-                </div>
-              </div>
-              <div className="info-row">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><rect x="2" y="4" width="20" height="16" rx="2"/><path d="m2 7 10 6 10-6"/></svg>
-                <div>
-                  <div className="lbl">Email</div>
-                  <div className="val"><M note="email real por confirmar"><a href="mailto:pedidos@sugarma.es">pedidos@sugarma.es</a></M></div>
-                </div>
-              </div>
-              <div className="info-row">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6" strokeLinecap="round" strokeLinejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 7v5l3 2"/></svg>
-                <div>
-                  <div className="lbl">Horario</div>
-                  <div className="val">L–V · 8:00–14:00 / 16:00–19:00</div>
-                </div>
-              </div>
-              <a className="whatsapp-btn" href="https://wa.me/34600000000" target="_blank" rel="noopener">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.5 14.4c-.3-.1-1.6-.8-1.9-.9-.3-.1-.4-.1-.6.1-.2.3-.7.9-.9 1-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.3-1.4-.8-.7-1.4-1.7-1.6-2-.2-.3 0-.5.1-.6.1-.1.3-.3.4-.5.1-.2.2-.3.3-.5.1-.2 0-.4 0-.5 0-.1-.6-1.5-.9-2.1-.2-.5-.5-.5-.6-.5h-.5c-.2 0-.5.1-.7.3-.2.3-.9.9-.9 2.2 0 1.3.9 2.5 1.1 2.7.1.2 1.9 2.9 4.6 4 .6.3 1.1.5 1.5.6.6.2 1.2.2 1.6.1.5-.1 1.6-.6 1.8-1.3.2-.6.2-1.2.2-1.3-.1-.1-.3-.2-.6-.3ZM12 2a10 10 0 0 0-8.5 15.2L2 22l4.9-1.4A10 10 0 1 0 12 2Z"/></svg>
-                Escribir por WhatsApp Business
-              </a>
+              <h3>Para darte una respuesta concreta</h3>
+              <div className="info-row"><span className="contact-step">01</span><div><div className="lbl">Pedidos y entregas</div><div className="val">Indica el número de pedido o albarán.</div></div></div>
+              <div className="info-row"><span className="contact-step">02</span><div><div className="lbl">Incidencias y devoluciones</div><div className="val">Describe el producto afectado y qué ha ocurrido.</div></div></div>
+              <div className="info-row"><span className="contact-step">03</span><div><div className="lbl">Servicios</div><div className="val">Cuéntanos el destino, los requisitos de acceso y la necesidad operativa.</div></div></div>
             </div>
-            <div className="map-embed" aria-label="Mapa: Aranjuez, Madrid">
-              <div className="pin">
-                <div className="pin-mark">
-                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round"><path d="M12 22s8-7 8-13a8 8 0 1 0-16 0c0 6 8 13 8 13Z"/><circle cx="12" cy="9" r="3"/></svg>
-                </div>
-                <div className="pin-label">[mapa: Google Maps · Aranjuez, Madrid]</div>
-              </div>
+            <div className="contact-validation">
+              <strong>Datos pendientes antes de publicar</strong>
+              <p>Dirección, teléfono, correo electrónico, horario y canal real de envío del formulario.</p>
             </div>
           </div>
 
           <form className="form reveal" onSubmit={submit} noValidate>
             {sent ? (
               <div className="form-success">
-                <h4>Solicitud enviada</h4>
-                <p>Hemos recibido tu mensaje. Un técnico se pondrá en contacto en menos de 24 h laborables.</p>
+                <h4>Consulta preparada</h4>
+                <p>Los datos se han validado en esta maqueta. Falta conectar el formulario al canal real antes de publicar.</p>
               </div>
             ) : (
               <React.Fragment>
-                <h3>Solicitud de presupuesto</h3>
-                <p className="hint">Solo profesionales (B2B). Para alta de cuenta acreditaremos los datos fiscales.</p>
+                <h3>Enviar consulta</h3>
+                <p className="hint">Los campos con asterisco son obligatorios.</p>
                 <div className="field-row">
                   <div className="field">
-                    <label htmlFor="f-empresa">Empresa <span className="req">*</span></label>
-                    <input id="f-empresa" type="text" value={form.empresa} onChange={e => set('empresa', e.target.value)} className={errors.empresa ? 'error' : ''} placeholder="Cooperativa, vivero, ayuntamiento..." />
-                    {errors.empresa && <div className="err-msg">{errors.empresa}</div>}
+                    <label htmlFor="f-nombre">Nombre <span className="req">*</span></label>
+                    <input id="f-nombre" type="text" value={form.nombre} onChange={e => set('nombre', e.target.value)} className={errors.nombre ? 'error' : ''} />
+                    {errors.nombre && <div className="err-msg">{errors.nombre}</div>}
                   </div>
                   <div className="field">
-                    <label htmlFor="f-cif">CIF <span className="req">*</span></label>
-                    <input id="f-cif" type="text" value={form.cif} onChange={e => set('cif', e.target.value)} className={errors.cif ? 'error' : ''} placeholder="B12345678" />
-                    {errors.cif && <div className="err-msg">{errors.cif}</div>}
+                    <label htmlFor="f-empresa">Empresa</label>
+                    <input id="f-empresa" type="text" value={form.empresa} onChange={e => set('empresa', e.target.value)} />
                   </div>
                 </div>
                 <div className="field-row">
                   <div className="field">
-                    <label htmlFor="f-persona">Persona de contacto <span className="req">*</span></label>
-                    <input id="f-persona" type="text" value={form.persona} onChange={e => set('persona', e.target.value)} className={errors.persona ? 'error' : ''} />
-                    {errors.persona && <div className="err-msg">{errors.persona}</div>}
-                  </div>
-                  <div className="field">
-                    <label htmlFor="f-tel">Teléfono</label>
-                    <input id="f-tel" type="tel" value={form.telefono} onChange={e => set('telefono', e.target.value)} placeholder="+34 ..." />
-                  </div>
-                </div>
-                <div className="field-row">
-                  <div className="field">
-                    <label htmlFor="f-email">Email <span className="req">*</span></label>
+                    <label htmlFor="f-email">Correo electrónico <span className="req">*</span></label>
                     <input id="f-email" type="email" value={form.email} onChange={e => set('email', e.target.value)} className={errors.email ? 'error' : ''} />
                     {errors.email && <div className="err-msg">{errors.email}</div>}
                   </div>
                   <div className="field">
-                    <label htmlFor="f-tipo">Tipo de cliente <span className="req">*</span></label>
+                    <label htmlFor="f-tel">Teléfono</label>
+                    <input id="f-tel" type="tel" value={form.telefono} onChange={e => set('telefono', e.target.value)} />
+                  </div>
+                </div>
+                <div className="field-row">
+                  <div className="field">
+                    <label htmlFor="f-pedido">Número de pedido o albarán</label>
+                    <input id="f-pedido" type="text" value={form.pedido} onChange={e => set('pedido', e.target.value)} />
+                  </div>
+                  <div className="field">
+                    <label htmlFor="f-tipo">Tipo de consulta <span className="req">*</span></label>
                     <select id="f-tipo" value={form.tipo} onChange={e => set('tipo', e.target.value)} className={errors.tipo ? 'error' : ''}>
                       <option value="">Selecciona…</option>
-                      <option value="cooperativa">Cooperativa agrícola</option>
-                      <option value="vivero">Vivero / Garden center</option>
-                      <option value="agricultor">Agricultor profesional</option>
-                      <option value="ayuntamiento">Ayuntamiento / Administración</option>
-                      <option value="paisajismo">Paisajismo / Jardinería</option>
-                      <option value="otro">Otro</option>
+                      <option value="pedido">Pedido o entrega</option>
+                      <option value="incidencia">Incidencia o devolución</option>
+                      <option value="servicio">Información sobre servicios</option>
+                      <option value="otro">Otra consulta</option>
                     </select>
                     {errors.tipo && <div className="err-msg">{errors.tipo}</div>}
                   </div>
                 </div>
                 <div className="field">
                   <label htmlFor="f-msg">Mensaje</label>
-                  <textarea id="f-msg" value={form.mensaje} onChange={e => set('mensaje', e.target.value)} placeholder="Servicio o producto de interés, cantidad estimada, fecha de necesidad..." />
+                  <textarea id="f-msg" value={form.mensaje} onChange={e => set('mensaje', e.target.value)} placeholder="Describe brevemente tu consulta..." />
                 </div>
                 <div className="field" style={{ display: 'flex', gap: 10, alignItems: 'flex-start', marginBottom: 0 }}>
                   <input id="f-acepta" type="checkbox" style={{ width: 18, height: 18, marginTop: 3 }} checked={form.acepta} onChange={e => set('acepta', e.target.checked)} />
-                  <label htmlFor="f-acepta" style={{ fontSize: 13, color: 'var(--ink-2)', margin: 0 }}>
-                    He leído y acepto la <a href="#" style={{ color: 'var(--green)', textDecoration: 'underline' }}>política de privacidad</a>. Mis datos se usarán únicamente para responder a esta solicitud.
-                  </label>
+                  <label htmlFor="f-acepta" style={{ fontSize: 13, color: 'var(--ink-2)', margin: 0 }}>He leído y acepto la <a href="#" style={{ color: 'var(--green)', textDecoration: 'underline' }}>política de privacidad</a>.</label>
                 </div>
                 {errors.acepta && <div className="err-msg" style={{ marginTop: 6 }}>{errors.acepta}</div>}
                 <div className="submit-row">
-                  <p className="legal">Solo profesionales (B2B). No atendemos pedidos a particulares.</p>
-                  <button type="submit" className="btn btn-primary">Enviar solicitud <span className="arr">→</span></button>
+                  <p className="legal">Usaremos tus datos únicamente para responder a esta consulta.</p>
+                  <button type="submit" className="btn btn-primary">Enviar consulta <span className="arr">→</span></button>
                 </div>
               </React.Fragment>
             )}
@@ -811,7 +743,7 @@ function Footer() {
               <span className="brand-mark">S</span>
               <span>Sugarma</span>
             </div>
-            <p>Almacenamiento, logística y distribución agrícola en Aranjuez. Distribuidor mayorista B2B y aliado de Pioneer, sirviendo a profesionales del centro peninsular desde 1987.</p>
+            <p>Almacenamiento, logística y distribución de semillas desde 1983. Trabajamos para Pioneer, próximamente Vylor, con un sistema de gestión de la calidad certificado conforme a ISO 9001.</p>
             <div className="socials" style={{ marginTop: 18 }}>
               <a href="#" aria-label="LinkedIn"><svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M19 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V5a2 2 0 0 0-2-2ZM8.3 18.3H5.7V9.7h2.6v8.6Zm-1.3-9.8a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3Zm11.3 9.8h-2.6v-4.2c0-1 0-2.3-1.4-2.3s-1.6 1.1-1.6 2.2v4.3H10V9.7h2.5v1.2c.4-.7 1.3-1.4 2.6-1.4 2.8 0 3.3 1.8 3.3 4.2v4.6Z"/></svg></a>
               <a href="#" aria-label="Instagram"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="1.6"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg></a>
@@ -822,14 +754,15 @@ function Footer() {
             <ul>
               <li><a href="#mision">Misión y valores</a></li>
               <li><a href="#historia">Historia y equipo</a></li>
-              <li><a href="#alianza">Alianza Pioneer</a></li>
+              <li><a href="#alianza">Pioneer, próximamente Vylor</a></li>
+              <li><a href="#calidad">Calidad ISO 9001</a></li>
             </ul>
           </div>
           <div>
             <h4>Servicios</h4>
             <ul>
               <li><a href="#almacenamiento">Almacenamiento</a></li>
-              <li><a href="#logistica">Logística y transporte</a></li>
+              <li><a href="#logistica">Logística y distribución</a></li>
               <li><a href="#incidencias">Gestión de incidencias</a></li>
               <li><a href="#fincas">Fincas especiales</a></li>
             </ul>
@@ -837,10 +770,10 @@ function Footer() {
           <div>
             <h4>Soporte</h4>
             <ul>
-              <li><a href="#faqs">FAQs técnicas</a></li>
+              <li><a href="#faqs">Preguntas frecuentes</a></li>
               <li><a href="#contacto">Formulario de contacto</a></li>
               <li><a href="#seguimiento">Seguimiento de pedidos</a></li>
-              <li><a href="#area-privada">Área privada de clientes</a></li>
+              <li><a href="#atencion-directa">Atención directa</a></li>
             </ul>
           </div>
         </div>
@@ -974,7 +907,7 @@ function App() {
         <Alianza />
         <Servicios />
         <Casos />
-        <Testimonials />
+        <Calidad />
         <Soporte />
         <Contact />
       </main>

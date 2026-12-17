@@ -1208,6 +1208,14 @@
   .cobertura { margin-top: 56px; display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: center; }
   .cobertura-text h3 { font-size: 28px; margin: 12px 0 12px; }
   .cobertura-text p { color: var(--ink-2); font-size: 16px; margin: 0 0 24px; }
+  .coverage-photo { min-height: 360px; overflow: hidden; border-radius: var(--radius); border: 1px solid var(--line); }
+  .coverage-photo img { width: 100%; height: 100%; min-height: 360px; object-fit: cover; display: block; }
+  .quality-card h3 { margin: 18px 0 10px; font-size: 20px; }
+  .quality-card p { margin: 0; color: var(--ink-2); }
+  .contact-step { font-family: var(--font-mono); color: var(--green); font-weight: 700; min-width: 28px; }
+  .contact-validation { margin-top: 16px; padding: 20px; border: 1px dashed var(--amber); background: color-mix(in oklab, var(--amber) 8%, var(--paper)); border-radius: var(--radius); }
+  .contact-validation strong { display: block; margin-bottom: 4px; }
+  .contact-validation p { margin: 0; color: var(--ink-2); font-size: 13px; }
   @media (max-width: 920px) { .cobertura { grid-template-columns: 1fr; gap: 40px; } }
 
   /* Casos de éxito */
@@ -1251,6 +1259,7 @@
   .faq-a-inner p { margin: 0; padding: 0 22px 20px; color: var(--ink-2); font-size: 14.5px; line-height: 1.55; }
 
   .soporte-side { display: grid; gap: 20px; }
+  .soporte-grid > *, .soporte-side, .side-card { min-width: 0; }
   .side-card { background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); padding: 26px; scroll-margin-top: 100px; }
   .side-icon { width: 48px; height: 48px; border-radius: 10px; background: color-mix(in oklab, var(--green) 12%, var(--bg)); color: var(--green); display: grid; place-items: center; margin-bottom: 16px; }
   .side-card h4 { font-size: 18px; margin-bottom: 6px; }
@@ -1259,6 +1268,11 @@
   .track-form input { flex: 1; padding: 11px 14px; border: 1px solid var(--line-2); border-radius: 8px; font-family: inherit; font-size: 14px; background: var(--bg); color: var(--ink); }
   .track-form input:focus { outline: none; border-color: var(--green); background: var(--paper); box-shadow: 0 0 0 3px color-mix(in oklab, var(--green) 12%, transparent); }
   .track-form .btn { padding: 11px 16px; font-size: 14px; }
+  @media (max-width: 560px) {
+    .track-form { flex-direction: column; }
+    .track-form input, .track-form .btn { width: 100%; }
+    .track-form .btn { justify-content: center; }
+  }
   .track-result { margin-top: 16px; padding-top: 16px; border-top: 1px solid var(--line); display: grid; gap: 10px; }
   .track-row { display: flex; align-items: center; gap: 10px; font-size: 14px; color: var(--ink); }
   .track-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
