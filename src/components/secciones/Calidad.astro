@@ -1,0 +1,19 @@
+---
+import Cabecera from '../Cabecera.astro';
+import { CALIDAD } from '../../data/calidad';
+import { CABECERAS } from '../../data/secciones';
+---
+<section class="testimonials" id="calidad">
+  <div class="container">
+    <Cabecera {...CABECERAS.calidad} />
+    <div class="test-grid">
+      {CALIDAD.map((c, i) => (
+        <article class="test quality-card reveal" style={`transition-delay:${i * 100}ms`}>
+          <div class="mark">{c.n}</div>
+          <h3>{c.title}</h3>
+          <p>{c.body}</p>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

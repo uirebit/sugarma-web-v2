@@ -10,3 +10,9 @@ Documentos/
 # Documentacion interna del proyecto (no publicar)
 PLAN.md
 docs/
+
+# Astro y Vercel
+node_modules/
+dist/
+.astro/
+.vercel/

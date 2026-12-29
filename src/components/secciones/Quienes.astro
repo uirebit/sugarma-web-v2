@@ -1,0 +1,49 @@
+---
+import Cabecera from '../Cabecera.astro';
+import { CABECERAS } from '../../data/secciones';
+import { HISTORIA } from '../../data/historia';
+import { VALORES } from '../../data/valores';
+---
+<section class="quienes" id="quienes">
+  <div class="container">
+    <Cabecera {...CABECERAS.quienes} />
+
+    <div id="mision" class="anchor"></div>
+    <div class="mision-band reveal">
+      <div class="mision-statement">
+        <span class="eyebrow">Misión y valores</span>
+        <p class="mision-quote">
+          No entendemos la logística como un simple traslado: protegemos el producto, mantenemos su identidad, coordinamos cada movimiento y ofrecemos información fiable durante todo el proceso.
+        </p>
+      </div>
+      <div class="values">
+        {VALORES.map((v) => (
+          <div class="value">
+            <h4><span class="num">{v.n}</span> {v.t}</h4>
+            <p>{v.d}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+
+    <div id="historia" class="anchor"></div>
+    <div class="historia reveal">
+      <div class="historia-head">
+        <span class="eyebrow">Historia y equipo</span>
+        <h3>Una trayectoria de cuatro décadas</h3>
+        <p>Una evolución basada en la experiencia, la capacidad operativa y el conocimiento de las necesidades reales de cada campaña.</p>
+      </div>
+      <ol class="timeline">
+        {HISTORIA.map((h) => (
+          <li class="tl-item">
+            <div class="tl-year">{h.year}</div>
+            <div class="tl-body">
+              <h4>{h.title}</h4>
+              <p>{h.body}</p>
+            </div>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </div>
+</section>

@@ -1,0 +1,51 @@
+---
+import Cabecera from '../Cabecera.astro';
+import Icono from '../Icono.astro';
+import { FAQS } from '../../data/faqs';
+import { CABECERAS } from '../../data/secciones';
+---
+<section class="soporte" id="soporte">
+  <div class="container">
+    <Cabecera {...CABECERAS.soporte} />
+
+    <div class="soporte-grid">
+      <div id="faqs" class="faq reveal">
+        <h3 class="block-title">Preguntas frecuentes</h3>
+        <div class="faq-list">
+          {FAQS.map((f, i) => (
+            <details class="faq-item" name="faqs" open={i === 0}>
+              <summary class="faq-q">
+                <span>{f.q}</span>
+                <span class="faq-icon" aria-hidden="true"></span>
+              </summary>
+              <p class="faq-a">{f.a}</p>
+            </details>
+          ))}
+        </div>
+      </div>
+
+      <div class="soporte-side">
+        <div id="seguimiento" class="side-card reveal">
+          <div class="side-icon"><Icono nombre="camion" tamano={22} /></div>
+          <h4>Seguimiento de pedidos</h4>
+          <p>Facilítanos el número de albarán o pedido y nuestro equipo te ofrecerá la información disponible.</p>
+          <div class="track-form">
+            <input type="text" placeholder="Número de pedido o albarán" aria-label="Número de pedido" />
+            <a href="#contacto" class="btn btn-primary">Consultar</a>
+          </div>
+          <p class="track-note">La consulta se completa con atención del equipo; la web no muestra estados automáticos.</p>
+        </div>
+
+        <div id="atencion-directa" class="side-card area-card reveal">
+          <div class="side-icon"><Icono nombre="candado" tamano={22} /></div>
+          <h4>Atención directa</h4>
+          <p>Para resolver una entrega, devolución o incidencia, indícanos la referencia y una breve descripción.</p>
+          <div class="area-actions">
+            <a href="#contacto" class="btn btn-primary">Contactar con soporte</a>
+          </div>
+          <p class="area-note">Una persona del equipo revisará la consulta y coordinará la respuesta.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

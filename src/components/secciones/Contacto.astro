@@ -1,0 +1,34 @@
+---
+import Cabecera from '../Cabecera.astro';
+import Pendiente from '../Pendiente.astro';
+import Formulario from '../Formulario.astro';
+import { CABECERAS, PASOS_CONTACTO } from '../../data/secciones';
+---
+<section class="contact" id="contacto">
+  <div class="container">
+    <Cabecera {...CABECERAS.contacto} />
+
+    <div class="contact-grid">
+      <div class="reveal">
+        <div class="info-card">
+          <h3>Para darte una respuesta concreta</h3>
+          {PASOS_CONTACTO.map((p) => (
+            <div class="info-row">
+              <span class="contact-step">{p.n}</span>
+              <div>
+                <div class="lbl">{p.titulo}</div>
+                <div class="val">{p.texto}</div>
+              </div>
+            </div>
+          ))}
+        </div>
+        <Pendiente class="contact-validation" motivo="Faltan la dirección, el correo y colocar teléfono y horario">
+          <strong>Datos pendientes antes de publicar</strong>
+          <p>Dirección, correo electrónico y canal real de envío del formulario. El teléfono y el horario ya están confirmados; falta colocarlos.</p>
+        </Pendiente>
+      </div>
+
+      <Formulario />
+    </div>
+  </div>
+</section>

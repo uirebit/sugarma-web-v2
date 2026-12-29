@@ -1,0 +1,32 @@
+---
+import Base from '../layouts/Base.astro';
+import Aviso from '../components/Aviso.astro';
+import Menu from '../components/Menu.astro';
+import Pie from '../components/Pie.astro';
+import Cookies from '../components/Cookies.astro';
+import Portada from '../components/secciones/Portada.astro';
+import Quienes from '../components/secciones/Quienes.astro';
+import Alianza from '../components/secciones/Alianza.astro';
+import Servicios from '../components/secciones/Servicios.astro';
+import Casos from '../components/secciones/Casos.astro';
+import Calidad from '../components/secciones/Calidad.astro';
+import Soporte from '../components/secciones/Soporte.astro';
+import Contacto from '../components/secciones/Contacto.astro';
+import { META } from '../data/empresa';
+---
+<Base titulo={META.titulo} descripcion={META.descripcion}>
+  <Aviso />
+  <Menu />
+  <main>
+    <Portada />
+    <Quienes />
+    <Alianza />
+    <Servicios />
+    <Casos />
+    <Calidad />
+    <Soporte />
+    <Contacto />
+  </main>
+  <Pie />
+  <Cookies />
+</Base>

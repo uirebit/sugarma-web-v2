@@ -1,0 +1,13 @@
+---
+// Nota interna o dato por confirmar. Se ve en desarrollo y en vista previa.
+// En producción no llega a salir: la compilación falla si queda alguno
+// (ver integraciones/comprobar-pendientes.mjs).
+interface Props {
+  motivo: string;
+  as?: 'div' | 'p' | 'span';
+  class?: string;
+  [atributo: string]: unknown;
+}
+const { motivo, as: Etiqueta = 'div', class: clase, ...resto } = Astro.props;
+---
+<Etiqueta class={clase} data-pendiente={motivo} {...resto}><slot /></Etiqueta>

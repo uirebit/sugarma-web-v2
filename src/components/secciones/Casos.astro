@@ -1,0 +1,22 @@
+---
+import Cabecera from '../Cabecera.astro';
+import { CASOS } from '../../data/casos';
+import { CABECERAS } from '../../data/secciones';
+---
+<section class="casos" id="casos">
+  <div class="container">
+    <Cabecera {...CABECERAS.casos} />
+    <div class="casos-grid">
+      {CASOS.map((c, i) => (
+        <article id={c.id} class="caso-card reveal" style={`transition-delay:${i * 90}ms`}>
+          <span class="caso-tag">{c.tag}</span>
+          <div class="caso-metric">{c.metric}</div>
+          <div class="caso-metric-lbl">{c.metricLabel}</div>
+          <h3>{c.title}</h3>
+          <p>{c.body}</p>
+          <a href="#contacto" class="caso-link">Ver cómo lo hacemos <span class="arr">→</span></a>
+        </article>
+      ))}
+    </div>
+  </div>
+</section>

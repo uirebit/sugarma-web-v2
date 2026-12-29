@@ -1,0 +1,49 @@
+---
+import Icono from '../Icono.astro';
+import Pendiente from '../Pendiente.astro';
+import { ALIANZA_DATOS } from '../../data/secciones';
+---
+<section class="alianza" id="alianza">
+  <div class="container">
+    <div class="alianza-grid reveal">
+      <div class="alianza-main">
+        <span class="eyebrow">Pioneer, próximamente Vylor</span>
+        <h2>Una colaboración construida sobre la <span class="pioneer-word">especialización</span></h2>
+        <p>
+          Sugarma trabaja para Pioneer en la gestión logística y distribución de sus semillas. Esta colaboración une el conocimiento de una marca de referencia con nuestra experiencia operativa, cercanía y capacidad de respuesta.
+        </p>
+        <div class="alianza-facts">
+          {ALIANZA_DATOS.map((d) => (
+            <div class="fact">
+              <div class="fact-num">{d.dato}</div>
+              <div class="fact-lbl">{d.texto}</div>
+            </div>
+          ))}
+        </div>
+        <Pendiente as="p" class="alianza-note" motivo="Nota interna sobre la transición a Vylor">
+          <Icono nombre="info" tamano={15} grosor={2} />
+          La fórmula oficial y la fecha de la transición a Vylor deben validarse antes de publicar.
+        </Pendiente>
+      </div>
+
+      <div class="alianza-badges">
+        <div class="badge-card pioneer-card">
+          <div class="logo-slot">
+            <span class="logo-text">PIONEER</span>
+            <Pendiente as="span" class="logo-tag" motivo="Falta el logo oficial de Pioneer">[logo oficial · por confirmar]</Pendiente>
+          </div>
+          <p>Marca para la que Sugarma presta servicios de logística y distribución</p>
+        </div>
+        <div class="badge-card iso-card">
+          <div class="iso-seal">
+            <Icono nombre="escudo" tamano={26} grosor={1.6} />
+          </div>
+          <div>
+            <strong>Certificación ISO 9001</strong>
+            <p>Sistema de gestión de la calidad</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>

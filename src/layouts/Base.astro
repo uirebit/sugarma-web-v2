@@ -1,0 +1,46 @@
+---
+import '../styles/fuentes.css';
+import '../styles/base.css';
+import '../styles/tema.css';
+import { esProduccion } from '../../integraciones/entorno.mjs';
+
+interface Props {
+  titulo: string;
+  descripcion: string;
+}
+const { titulo, descripcion } = Astro.props;
+const canonica = new URL(Astro.url.pathname, Astro.site);
+---
+<!doctype html>
+<html lang="es" data-design="logistica">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{titulo}</title>
+    <meta name="description" content={descripcion} />
+    <link rel="canonical" href={canonica} />
+    {!esProduccion() && <meta name="robots" content="noindex, nofollow" />}
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <script is:inline>document.documentElement.classList.add('js');</script>
+  </head>
+  <body>
+    <slot />
+
+    <script>
+      // Aparición al hacer scroll. Pasados 1,6 s se muestra todo, para que nada se quede oculto.
+      const ocultos = document.querySelectorAll('.reveal');
+      const mostrar = (el: Element) => el.classList.add('in');
+      const observador = new IntersectionObserver(
+        (entradas) =>
+          entradas.forEach((e) => {
+            if (!e.isIntersecting) return;
+            mostrar(e.target);
+            observador.unobserve(e.target);
+          }),
+        { rootMargin: '0px 0px -8% 0px' },
+      );
+      ocultos.forEach((el) => observador.observe(el));
+      setTimeout(() => ocultos.forEach(mostrar), 1600);
+    </script>
+  </body>
+</html>

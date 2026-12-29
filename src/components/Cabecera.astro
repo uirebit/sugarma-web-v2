@@ -1,0 +1,16 @@
+---
+interface Props {
+  antetitulo: string;
+  titulo: string;
+  texto: string;
+  ambar?: boolean;
+}
+const { antetitulo, titulo, texto, ambar = false } = Astro.props;
+---
+<div class="section-head reveal">
+  <div>
+    <span class:list={['eyebrow', { amber: ambar }]}>{antetitulo}</span>
+    <h2>{titulo}</h2>
+  </div>
+  <p>{texto}</p>
+</div>

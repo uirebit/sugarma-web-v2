@@ -1,0 +1,103 @@
+---
+import Pendiente from './Pendiente.astro';
+---
+<!-- El botón nace desactivado: sin JavaScript no hay validación ni envío. -->
+<form class="form reveal" method="post" novalidate>
+  <div data-paso="datos">
+    <h3>Enviar consulta</h3>
+    <p class="hint">Los campos con asterisco son obligatorios.</p>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-nombre">Nombre <span class="req">*</span></label>
+        <input id="f-nombre" name="nombre" type="text" autocomplete="name" aria-required="true" aria-describedby="e-nombre" />
+        <div class="err-msg" id="e-nombre" hidden></div>
+      </div>
+      <div class="field">
+        <label for="f-empresa">Empresa</label>
+        <input id="f-empresa" name="empresa" type="text" autocomplete="organization" />
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-email">Correo electrónico <span class="req">*</span></label>
+        <input id="f-email" name="email" type="email" autocomplete="email" aria-required="true" aria-describedby="e-email" />
+        <div class="err-msg" id="e-email" hidden></div>
+      </div>
+      <div class="field">
+        <label for="f-tel">Teléfono</label>
+        <input id="f-tel" name="telefono" type="tel" autocomplete="tel" />
+      </div>
+    </div>
+    <div class="field-row">
+      <div class="field">
+        <label for="f-pedido">Número de pedido o albarán</label>
+        <input id="f-pedido" name="pedido" type="text" />
+      </div>
+      <div class="field">
+        <label for="f-tipo">Tipo de consulta <span class="req">*</span></label>
+        <select id="f-tipo" name="tipo" aria-required="true" aria-describedby="e-tipo">
+          <option value="">Selecciona…</option>
+          <option value="pedido">Pedido o entrega</option>
+          <option value="incidencia">Incidencia o devolución</option>
+          <option value="servicio">Información sobre servicios</option>
+          <option value="otro">Otra consulta</option>
+        </select>
+        <div class="err-msg" id="e-tipo" hidden></div>
+      </div>
+    </div>
+    <div class="field">
+      <label for="f-msg">Mensaje</label>
+      <textarea id="f-msg" name="mensaje" placeholder="Describe brevemente tu consulta..."></textarea>
+    </div>
+    <div class="field field-check">
+      <input id="f-acepta" name="acepta" type="checkbox" aria-required="true" aria-describedby="e-acepta" />
+      <label for="f-acepta">He leído y acepto la <a href="#" class="enlace">política de privacidad</a>.</label>
+    </div>
+    <div class="err-msg err-check" id="e-acepta" hidden></div>
+    <div class="submit-row">
+      <p class="legal">Usaremos tus datos únicamente para responder a esta consulta.</p>
+      <button type="submit" class="btn btn-primary" disabled>Enviar consulta <span class="arr">→</span></button>
+    </div>
+  </div>
+  <Pendiente class="form-success" motivo="El formulario no está conectado a ningún canal de envío" data-paso="final" tabindex="-1" hidden>
+    <h4>Consulta preparada</h4>
+    <p>Los datos se han validado en esta maqueta. Falta conectar el formulario al canal real antes de publicar.</p>
+  </Pendiente>
+</form>
+
+<script>
+  const form = document.querySelector<HTMLFormElement>('.form')!;
+  form.querySelector<HTMLButtonElement>('[type=submit]')!.disabled = false;
+
+  const validar = (datos: FormData): Record<string, string> => ({
+    nombre: String(datos.get('nombre')).trim() ? '' : 'Indica tu nombre',
+    email: /^\S+@\S+\.\S+$/.test(String(datos.get('email'))) ? '' : 'Correo electrónico no válido',
+    tipo: datos.get('tipo') ? '' : 'Selecciona el tipo de consulta',
+    acepta: datos.has('acepta') ? '' : 'Debes aceptar la política de privacidad',
+  });
+
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    const errores = Object.entries(validar(new FormData(form)));
+    for (const [campo, mensaje] of errores) {
+      const control = form.elements.namedItem(campo) as HTMLInputElement | HTMLSelectElement;
+      const aviso = document.getElementById(`e-${campo}`)!;
+      control.classList.toggle('error', mensaje !== '');
+      control.setAttribute('aria-invalid', String(mensaje !== ''));
+      aviso.textContent = mensaje;
+      aviso.hidden = mensaje === '';
+    }
+
+    const primero = errores.find(([, mensaje]) => mensaje)?.[0];
+    if (primero) {
+      (form.elements.namedItem(primero) as HTMLElement).focus();
+      return;
+    }
+
+    // Aquí irá el envío (RSS-650). Hasta entonces no se envía nada ni se dice que se ha enviado.
+    form.querySelector<HTMLElement>('[data-paso=datos]')!.hidden = true;
+    const final = form.querySelector<HTMLElement>('[data-paso=final]')!;
+    final.hidden = false;
+    final.focus();
+  });
+</script>

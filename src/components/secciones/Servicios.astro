@@ -1,0 +1,41 @@
+---
+import { Image } from 'astro:assets';
+import camion from '../../assets/camion-carga.webp';
+import Cabecera from '../Cabecera.astro';
+import Icono from '../Icono.astro';
+import { CABECERAS } from '../../data/secciones';
+import { SERVICIOS } from '../../data/servicios';
+---
+<section class="servicios" id="servicios">
+  <div class="container">
+    <Cabecera {...CABECERAS.servicios} />
+
+    <div class="serv-grid">
+      {SERVICIOS.map((s, i) => (
+        <article id={s.id} class="serv-card reveal" style={`transition-delay:${i * 70}ms`}>
+          <div class="serv-icon"><Icono nombre={s.icono} /></div>
+          <h3>{s.label}</h3>
+          <p class="serv-desc">{s.desc}</p>
+          <ul class="serv-points">
+            {s.points.map((p) => (
+              <li><Icono nombre="visto" tamano={15} grosor={2.5} />{p}</li>
+            ))}
+          </ul>
+          <a href="#contacto" class="serv-link">Consultar este servicio <span class="arr">→</span></a>
+        </article>
+      ))}
+    </div>
+
+    <div class="cobertura reveal">
+      <div class="coverage-photo">
+        <Image src={camion} alt="Preparación de una expedición de semillas" />
+      </div>
+      <div class="cobertura-text">
+        <span class="eyebrow amber">Cada entrega, coordinada</span>
+        <h3>Del almacén al destino acordado</h3>
+        <p>Planificamos rutas y cargas, coordinamos a los transportistas y hacemos seguimiento de cada expedición. Para destinos con restricciones, revisamos previamente el acceso, los horarios y la descarga.</p>
+        <a href="#contacto" class="btn btn-primary">Cuéntanos tu necesidad <span class="arr">→</span></a>
+      </div>
+    </div>
+  </div>
+</section>

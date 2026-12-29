@@ -1,0 +1,23 @@
+<div class="cookies" role="dialog" aria-label="Aviso de cookies">
+  <h4>Usamos cookies</h4>
+  <p>Utilizamos cookies propias y de terceros para mejorar la navegación y analizar el tráfico. Más en nuestra <a href="#" class="enlace">Política de cookies</a>.</p>
+  <div class="actions">
+    <button type="button" class="btn btn-primary" data-cookies="all">Aceptar todas</button>
+    <button type="button" class="btn btn-secondary" data-cookies="essential">Solo esenciales</button>
+    <button type="button" class="btn btn-secondary" data-cookies="config">Configurar</button>
+  </div>
+</div>
+
+<script>
+  const CLAVE = 'sugarma_cookies';
+  const aviso = document.querySelector<HTMLElement>('.cookies')!;
+
+  if (!localStorage.getItem(CLAVE)) setTimeout(() => aviso.classList.add('show'), 800);
+
+  aviso.addEventListener('click', (e) => {
+    const eleccion = (e.target as Element).closest<HTMLElement>('[data-cookies]')?.dataset.cookies;
+    if (!eleccion) return;
+    localStorage.setItem(CLAVE, eleccion);
+    aviso.classList.remove('show');
+  });
+</script>

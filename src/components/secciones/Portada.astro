@@ -1,0 +1,33 @@
+---
+import { Image } from 'astro:assets';
+import exterior from '../../assets/almacen-exterior.webp';
+import { PORTADA_DATOS } from '../../data/secciones';
+---
+<section class="hero" data-variant="fullbleed" id="inicio">
+  <div class="hero-bleed">
+    <Image src={exterior} alt="Exterior del almacén de Sugarma" loading="eager" fetchpriority="high" />
+    <div class="container">
+      <div class="hero-grid reveal">
+        <div>
+          <span class="eyebrow">Logística y distribución de semillas desde 1983</span>
+          <h1>Cada semilla, en el <em>lugar correcto</em></h1>
+          <p class="hero-sub">
+            Gestionamos el almacenamiento, la logística y la distribución de semillas con precisión, trazabilidad y atención directa. Trabajamos para <strong>Pioneer</strong>, próximamente Vylor, desde la entrada en almacén hasta la entrega.
+          </p>
+          <div class="hero-ctas">
+            <a href="#servicios" class="btn btn-amber">Conoce nuestros servicios <span class="arr">→</span></a>
+            <a href="#contacto" class="btn btn-secondary">Contacta con nosotros</a>
+          </div>
+          <div class="hero-meta">
+            {PORTADA_DATOS.map((d) => (
+              <div>
+                <div class="num">{d.dato}</div>
+                <div class="lbl">{d.texto}</div>
+              </div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
