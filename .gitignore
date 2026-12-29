@@ -1,0 +1,12 @@
+# Notas de Claude para este proyecto (no publicar)
+.claude/
+
+# Material que manda el cliente (no publicar)
+material-cliente/
+
+# Registro de horas (no publicar)
+Documentos/
+
+# Documentacion interna del proyecto (no publicar)
+PLAN.md
+docs/
