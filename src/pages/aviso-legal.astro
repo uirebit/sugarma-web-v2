@@ -1,0 +1,36 @@
+---
+import Legal from '../layouts/Legal.astro';
+import Correo from '../components/Correo.astro';
+import { EMPRESA } from '../data/empresa';
+---
+<Legal titulo="Aviso legal" descripcion="Datos identificativos de SUGARMA, S.L. y condiciones de uso de su página web.">
+  <h2>Titular de la web</h2>
+  <p>En cumplimiento del artículo 10 de la Ley 34/2002, de servicios de la sociedad de la información y de comercio electrónico, estos son los datos del titular de sugarma.es:</p>
+  <dl>
+    <dt>Denominación social</dt><dd>{EMPRESA.razonSocial}</dd>
+    <dt>CIF</dt><dd>{EMPRESA.cif}</dd>
+    <dt>Domicilio</dt><dd>{EMPRESA.domicilioFiscal} (Madrid)</dd>
+    <dt>Datos registrales</dt><dd>{EMPRESA.registro}</dd>
+    <dt>Teléfono</dt><dd>{EMPRESA.telefonos.join(' · ')}</dd>
+    <dt>Correo electrónico</dt><dd><Correo /></dd>
+  </dl>
+
+  <h2>Objeto</h2>
+  <p>Esta web informa sobre {EMPRESA.razonSocial} y sus servicios de almacenamiento, logística y distribución de semillas, y ofrece un medio para ponerse en contacto con la empresa. No es una tienda: a través de ella no se venden productos ni se contratan servicios.</p>
+
+  <h2>Uso de la web</h2>
+  <p>El acceso es libre y gratuito. Quien la visita se compromete a usarla conforme a la ley y a no dañarla, no impedir su funcionamiento y no enviar datos falsos o de otras personas sin su permiso.</p>
+
+  <h2>Contenidos y responsabilidad</h2>
+  <p>Procuramos que la información sea correcta y esté al día, pero puede contener errores o cambiar sin previo aviso. Los horarios, plazos y condiciones de un servicio concreto son los que se confirmen directamente con el cliente.</p>
+  <p>Si la web enlaza a páginas de terceros, {EMPRESA.razonSocial} no controla su contenido. Si nos avisas de que un enlace lleva a un contenido ilícito, lo retiraremos.</p>
+
+  <h2>Propiedad intelectual e industrial</h2>
+  <p>Los textos, las imágenes, el diseño y el logotipo de esta web pertenecen a {EMPRESA.razonSocial} o se usan con autorización de sus titulares. No se pueden reproducir, distribuir ni modificar sin permiso, salvo en los casos que permite la ley. Las marcas de terceros pertenecen a sus propietarios.</p>
+
+  <h2>Protección de datos y cookies</h2>
+  <p>El tratamiento de los datos personales se explica en la <a href="/privacidad/">política de privacidad</a>, y el uso de cookies, en la <a href="/cookies/">política de cookies</a>.</p>
+
+  <h2>Ley aplicable</h2>
+  <p>Este aviso legal se rige por la ley española. Los conflictos se someterán a los juzgados y tribunales que correspondan según la ley.</p>
+</Legal>

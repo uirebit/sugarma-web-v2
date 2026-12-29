@@ -505,35 +505,29 @@
     color: color-mix(in oklab, var(--bg) 50%, transparent);
   }
   footer.site .legal-row a { margin-right: 18px; }
-  footer.site .socials { display: flex; gap: 12px; margin-top: 18px; }
-  footer.site .socials a {
-    width: 36px; height: 36px;
-    border-radius: 50%;
-    border: 1px solid color-mix(in oklab, var(--bg) 18%, transparent);
-    display: grid; place-items: center;
-    transition: background .2s, border-color .2s;
-  }
-  footer.site .socials a:hover { background: var(--amber); border-color: var(--amber); color: var(--ink); }
 
-  /* ---------- Cookie banner ---------- */
-  .cookies {
-    position: fixed;
-    bottom: 16px; left: 16px; right: 16px;
-    max-width: 540px;
-    background: var(--paper);
-    border: 1px solid var(--line-2);
-    box-shadow: var(--shadow-lg);
-    border-radius: var(--radius);
-    padding: 20px 22px;
-    z-index: 100;
-    transform: translateY(120%);
-    transition: transform .4s cubic-bezier(.2,.7,.2,1);
+  /* ---------- Páginas legales ---------- */
+  .legal-page { background: var(--bg); } /* tapa las líneas del fondo, que cruzarían el texto */
+  .legal-doc { max-width: 836px; padding-block: 72px 96px; }
+  .legal-doc h1 { font-size: clamp(32px, 4vw, 46px); }
+  .legal-doc .fecha { margin: 12px 0 0; font-size: 14px; color: var(--ink-3); }
+  .legal-doc .entrada { margin-top: 32px; }
+  .legal-doc h2 { margin: 44px 0 12px; font-size: 22px; }
+  .legal-doc p, .legal-doc li { color: var(--ink-2); }
+  .legal-doc p { margin: 0 0 14px; }
+  .legal-doc ul { margin: 0 0 14px; padding-left: 20px; display: grid; gap: 6px; }
+  .legal-doc a { color: var(--green); text-decoration: underline; overflow-wrap: anywhere; }
+  .legal-doc dl { display: grid; grid-template-columns: 200px 1fr; margin: 0 0 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); }
+  .legal-doc dt, .legal-doc dd { margin: 0; padding: 12px 18px; border-top: 1px solid var(--line); }
+  .legal-doc dt { font-weight: 600; }
+  .legal-doc dd { color: var(--ink-2); }
+  .legal-doc dt:first-of-type, .legal-doc dt:first-of-type + dd { border-top: 0; }
+  @media (max-width: 640px) {
+    .legal-doc { padding-block: 48px 64px; }
+    .legal-doc dl { grid-template-columns: 1fr; }
+    .legal-doc dt { padding-bottom: 0; }
+    .legal-doc dd { padding-top: 2px; border-top: 0; }
   }
-  .cookies.show { transform: translateY(0); }
-  .cookies h4 { font-size: 15px; margin-bottom: 4px; }
-  .cookies p { font-size: 13px; color: var(--ink-2); margin: 0 0 14px; }
-  .cookies .actions { display: flex; gap: 8px; flex-wrap: wrap; }
-  .cookies .btn { padding: 10px 16px; font-size: 13px; }
 
   /* ---------- Reveal on scroll ----------
      Solo con JavaScript (clase .js en <html>); sin él, el contenido se ve igualmente.

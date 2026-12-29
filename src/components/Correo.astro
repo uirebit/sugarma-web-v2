@@ -1,0 +1,7 @@
+---
+import Pendiente from './Pendiente.astro';
+import { EMPRESA } from '../data/empresa';
+---
+{EMPRESA.correo
+  ? <a href={`mailto:${EMPRESA.correo}`}>{EMPRESA.correo}</a>
+  : <Pendiente as="span" motivo="Falta el correo electrónico definitivo">[correo pendiente]</Pendiente>}

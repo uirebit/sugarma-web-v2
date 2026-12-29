@@ -16,8 +16,6 @@ export const ICONOS = {
   telefono:
     '<path d="M21 16.5v3a1.5 1.5 0 0 1-1.6 1.5A16.4 16.4 0 0 1 3 4.6 1.5 1.5 0 0 1 4.5 3h3a1.5 1.5 0 0 1 1.5 1.2l.7 3a1.5 1.5 0 0 1-.4 1.4L7.8 10a13 13 0 0 0 6.2 6.2l1.4-1.5a1.5 1.5 0 0 1 1.4-.4l3 .7a1.5 1.5 0 0 1 1.2 1.5Z"/>',
   reloj: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
-  instagram:
-    '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>',
 } as const;
 
 export type NombreIcono = keyof typeof ICONOS;

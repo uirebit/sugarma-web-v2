@@ -56,28 +56,28 @@ export const PIE = [
   {
     titulo: 'Quiénes somos',
     enlaces: [
-      { label: 'Misión y valores', href: '#mision' },
-      { label: 'Historia y equipo', href: '#historia' },
-      { label: 'Pioneer, próximamente Vylor', href: '#alianza' },
-      { label: 'Calidad ISO 9001', href: '#calidad' },
+      { label: 'Misión y valores', href: '/#mision' },
+      { label: 'Historia y equipo', href: '/#historia' },
+      { label: 'Pioneer, próximamente Vylor', href: '/#alianza' },
+      { label: 'Calidad ISO 9001', href: '/#calidad' },
     ],
   },
   {
     titulo: 'Servicios',
     enlaces: [
-      { label: 'Almacenamiento', href: '#almacenamiento' },
-      { label: 'Logística y distribución', href: '#logistica' },
-      { label: 'Gestión de incidencias', href: '#incidencias' },
-      { label: 'Fincas especiales', href: '#fincas' },
+      { label: 'Almacenamiento', href: '/#almacenamiento' },
+      { label: 'Logística y distribución', href: '/#logistica' },
+      { label: 'Gestión de incidencias', href: '/#incidencias' },
+      { label: 'Fincas especiales', href: '/#fincas' },
     ],
   },
   {
     titulo: 'Soporte',
     enlaces: [
-      { label: 'Preguntas frecuentes', href: '#faqs' },
-      { label: 'Formulario de contacto', href: '#contacto' },
-      { label: 'Seguimiento de pedidos', href: '#seguimiento' },
-      { label: 'Atención directa', href: '#atencion-directa' },
+      { label: 'Preguntas frecuentes', href: '/#faqs' },
+      { label: 'Formulario de contacto', href: '/#contacto' },
+      { label: 'Seguimiento de pedidos', href: '/#seguimiento' },
+      { label: 'Atención directa', href: '/#atencion-directa' },
     ],
   },
 ];

@@ -1,0 +1,42 @@
+---
+import Legal from '../layouts/Legal.astro';
+import Correo from '../components/Correo.astro';
+import Pendiente from '../components/Pendiente.astro';
+import { EMPRESA } from '../data/empresa';
+---
+<Legal titulo="Política de privacidad" descripcion="Cómo trata SUGARMA, S.L. los datos personales que recibe a través de su página web.">
+  <h2>Quién es el responsable</h2>
+  <dl>
+    <dt>Responsable</dt><dd>{EMPRESA.razonSocial}, CIF {EMPRESA.cif}</dd>
+    <dt>Domicilio</dt><dd>{EMPRESA.domicilioFiscal} (Madrid)</dd>
+    <dt>Teléfono</dt><dd>{EMPRESA.telefonos.join(' · ')}</dd>
+    <dt>Correo electrónico</dt><dd><Correo /></dd>
+  </dl>
+
+  <h2>Qué datos tratamos y para qué</h2>
+  <p><strong>Consultas.</strong> Cuando nos escribes por el formulario, tratamos tu nombre, tu correo electrónico, el tipo de consulta y, si los indicas, tu empresa, tu teléfono, el número de pedido o albarán y el mensaje. Los usamos solo para responderte y gestionar lo que nos pides. La base jurídica es tu consentimiento, que das al marcar la casilla y enviar el formulario. Si nos llamas o nos escribes por correo, usamos los datos que nos des con el mismo fin.</p>
+  <p><strong>Seguridad de la web.</strong> Al visitar la web, el servidor recibe datos técnicos, como la dirección IP y el navegador. Se usan para mostrar la página y protegerla de ataques y de envíos automáticos. La base jurídica es nuestro interés legítimo en que la web funcione y sea segura.</p>
+  <p>No enviamos publicidad, no elaboramos perfiles y no tomamos decisiones automatizadas con tus datos.</p>
+
+  <h2>Si es obligatorio darlos</h2>
+  <p>No. Pero sin los campos marcados con asterisco no podemos responder a una consulta enviada por el formulario.</p>
+
+  <h2>Cuánto tiempo los guardamos</h2>
+  <p>Guardamos los datos de una consulta mientras la atendemos y, después, solo durante los plazos en que la ley pueda exigirnos responsabilidades. Si la consulta acaba en una relación comercial, se conservan mientras dure y durante los plazos que marcan las leyes mercantiles y fiscales.</p>
+
+  <Pendiente motivo="Privacidad: confirmar los proveedores al conectar el formulario y elegir el alojamiento">
+    <h2>Quién más puede acceder a ellos</h2>
+    <p>No vendemos ni cedemos tus datos a terceros, salvo obligación legal. Usamos estos proveedores, que los tratan por encargo nuestro:</p>
+    <ul>
+      <li><strong>Vercel Inc.</strong> (Estados Unidos): alojamiento de la web.</li>
+      <li><strong>Plus Five Five, Inc. (Resend)</strong> (Estados Unidos): envío a nuestro correo de las consultas del formulario.</li>
+      <li><strong>Cloudflare, Inc.</strong> (Estados Unidos): comprobación de que el formulario lo envía una persona y no un programa. Cloudflare también usa esos datos técnicos, como responsable propio, para mejorar su detección de programas automáticos.</li>
+    </ul>
+    <p>Estos proveedores pueden tratar datos en Estados Unidos. Los tres declaran su adhesión al Marco de Privacidad de Datos entre la Unión Europea y Estados Unidos, que la Comisión Europea considera un nivel de protección adecuado.</p>
+  </Pendiente>
+
+  <h2>Tus derechos</h2>
+  <p>Puedes pedirnos el acceso a tus datos, su rectificación, su supresión, la limitación de su tratamiento y su portabilidad, y oponerte a que los tratemos. También puedes retirar tu consentimiento cuando quieras; lo que se haya hecho antes con él sigue siendo válido.</p>
+  <p>Para ejercerlos, escribe a <Correo /> o por correo postal al domicilio indicado arriba. Si tenemos dudas razonables sobre tu identidad, te pediremos información para confirmarla.</p>
+  <p>Si crees que no hemos tratado bien tus datos, puedes reclamar ante la <a href="https://www.aepd.es" rel="external">Agencia Española de Protección de Datos</a>.</p>
+</Legal>
