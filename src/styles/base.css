@@ -129,30 +129,8 @@
     display: flex; align-items: center; justify-content: space-between;
     padding: 16px 0;
   }
-  .brand {
-    display: inline-flex; align-items: center; gap: 12px;
-    font-family: var(--font-display);
-    font-size: 22px; font-weight: 600;
-    letter-spacing: -0.01em;
-  }
-  .brand-mark {
-    width: 34px; height: 34px;
-    border-radius: 50%;
-    background: var(--green);
-    display: grid; place-items: center;
-    color: var(--bg);
-    font-family: var(--font-display);
-    font-weight: 600;
-    font-size: 16px;
-    box-shadow: inset 0 -2px 0 rgba(0,0,0,.18);
-    position: relative;
-  }
-  .brand-mark::after {
-    content: "";
-    position: absolute; inset: 3px;
-    border: 1px solid color-mix(in oklab, var(--bg) 30%, transparent);
-    border-radius: 50%;
-  }
+  .brand { display: inline-flex; }
+  .brand img { width: auto; height: 28px; }
   .nav-links {
     display: flex; gap: 32px;
     font-size: 14.5px;
@@ -513,8 +491,7 @@
     border-bottom: 1px solid color-mix(in oklab, var(--bg) 12%, transparent);
   }
   @media (max-width: 720px) { footer.site .foot-grid { grid-template-columns: 1fr 1fr; gap: 32px; } }
-  footer.site .brand { color: var(--bg); margin-bottom: 14px; }
-  footer.site .brand-mark { background: var(--amber); color: var(--ink); }
+  footer.site .brand { margin-bottom: 18px; }
   footer.site p, footer.site li { font-size: 13.5px; line-height: 1.65; }
   footer.site ul { list-style: none; padding: 0; margin: 0; display: grid; gap: 8px; }
   footer.site a:hover { color: var(--bg); }
@@ -664,11 +641,6 @@
   .alianza-note svg { color: var(--amber); flex-shrink: 0; }
   .alianza-badges { display: grid; gap: 16px; }
   .badge-card { background: color-mix(in oklab, var(--bg) 8%, var(--green)); border: 1px solid rgba(255,255,255,.16); border-radius: var(--radius); padding: 22px; }
-  .pioneer-card { text-align: center; }
-  .logo-slot { background: color-mix(in oklab, var(--bg) 96%, transparent); border-radius: 8px; padding: 22px 16px; display: grid; gap: 6px; place-items: center; margin-bottom: 12px; border: 1px dashed var(--line-2); }
-  .logo-text { font-family: var(--font-display); font-weight: 700; letter-spacing: .14em; font-size: 24px; color: var(--green-2); }
-  .logo-tag { font-size: 10px; letter-spacing: .06em; text-transform: uppercase; color: var(--ink-3); }
-  .pioneer-card p { margin: 0; font-size: 12.5px; color: color-mix(in oklab, var(--bg) 80%, transparent); }
   .iso-card { display: flex; gap: 14px; align-items: center; }
   .iso-seal { width: 48px; height: 48px; border-radius: 50%; background: var(--amber); color: var(--green-2); display: grid; place-items: center; flex-shrink: 0; }
   .iso-card strong { color: var(--bg); display: block; font-size: 15px; }

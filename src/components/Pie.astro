@@ -1,5 +1,6 @@
 ---
 import Icono from './Icono.astro';
+import logo from '../assets/sugarma-negativo.svg';
 import { EMPRESA } from '../data/empresa';
 import { PIE } from '../data/secciones';
 ---
@@ -8,8 +9,7 @@ import { PIE } from '../data/secciones';
     <div class="foot-grid">
       <div>
         <div class="brand">
-          <span class="brand-mark" aria-hidden="true">S</span>
-          <span>Sugarma</span>
+          <img src={logo.src} width={logo.width} height={logo.height} alt="Sugarma" />
         </div>
         <p>Almacenamiento, logística y distribución de semillas desde 1983. Trabajamos para Pioneer, próximamente Vylor, con un sistema de gestión de la calidad certificado conforme a ISO 9001.</p>
         <div class="socials">

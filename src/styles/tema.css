@@ -71,8 +71,6 @@ html[data-design="logistica"] .tl-year {
 html[data-design="logistica"] .btn { border-radius: 4px; font-weight: 600; }
 
 /* ---------- Header ---------- */
-html[data-design="logistica"] .brand-mark { border-radius: 4px; }
-html[data-design="logistica"] .brand-mark::after { border-radius: 2px; }
 html[data-design="logistica"] .nav-links { font-size: 14px; font-weight: 500; }
 html[data-design="logistica"] .dropdown { border-radius: 6px; }
 
@@ -119,7 +117,6 @@ html[data-design="logistica"] .hero-meta .lbl { font-family: var(--font-mono); f
 html[data-design="logistica"] .alianza { background: var(--ink); }
 html[data-design="logistica"] .alianza .pioneer-word { color: var(--amber); }
 html[data-design="logistica"] .badge-card { background: rgba(255,255,255,.05); border-color: rgba(255,255,255,.12); border-radius: 4px; }
-html[data-design="logistica"] .logo-text { color: var(--green-2); }
 html[data-design="logistica"] .iso-seal { border-radius: 4px; }
 
 /* ---------- Calidad ---------- */
@@ -136,5 +133,4 @@ html[data-design="logistica"] .field textarea { border-radius: 4px; }
 
 /* ---------- Footer ---------- */
 html[data-design="logistica"] footer.site { background: var(--ink); }
-html[data-design="logistica"] footer.site .brand-mark { border-radius: 4px; }
 html[data-design="logistica"] footer.site h4 { font-family: var(--font-mono); letter-spacing: .08em; font-size: 12px; }
