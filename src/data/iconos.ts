@@ -12,6 +12,10 @@ export const ICONOS = {
   escudo: '<path d="M12 2 4 6v6c0 5 3.5 9 8 10 4.5-1 8-5 8-10V6l-8-4Z"/><path d="m9 12 2 2 4-4"/>',
   visto: '<path d="m5 12 5 5L20 7"/>',
   candado: '<rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/>',
+  lugar: '<path d="M12 21s7-6.1 7-11a7 7 0 1 0-14 0c0 4.9 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/>',
+  telefono:
+    '<path d="M21 16.5v3a1.5 1.5 0 0 1-1.6 1.5A16.4 16.4 0 0 1 3 4.6 1.5 1.5 0 0 1 4.5 3h3a1.5 1.5 0 0 1 1.5 1.2l.7 3a1.5 1.5 0 0 1-.4 1.4L7.8 10a13 13 0 0 0 6.2 6.2l1.4-1.5a1.5 1.5 0 0 1 1.4-.4l3 .7a1.5 1.5 0 0 1 1.2 1.5Z"/>',
+  reloj: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
   instagram:
     '<rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/>',
 } as const;

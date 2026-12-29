@@ -1,7 +1,9 @@
 ---
 import Cabecera from '../Cabecera.astro';
+import Icono from '../Icono.astro';
 import Pendiente from '../Pendiente.astro';
 import Formulario from '../Formulario.astro';
+import { EMPRESA } from '../../data/empresa';
 import { CABECERAS, PASOS_CONTACTO } from '../../data/secciones';
 ---
 <section class="contact" id="contacto">
@@ -10,6 +12,34 @@ import { CABECERAS, PASOS_CONTACTO } from '../../data/secciones';
 
     <div class="contact-grid">
       <div class="reveal">
+        <div class="info-card">
+          <h3>Dónde estamos y cuándo atendemos</h3>
+          <div class="info-row">
+            <Icono nombre="lugar" tamano={22} />
+            <div>
+              <div class="lbl">Dirección</div>
+              <div class="val">{EMPRESA.direccion}</div>
+            </div>
+          </div>
+          <div class="info-row">
+            <Icono nombre="telefono" tamano={22} />
+            <div>
+              <div class="lbl">Teléfono</div>
+              {EMPRESA.telefonos.map((t) => (
+                <div class="val"><a href={`tel:+34${t.replaceAll(' ', '')}`}>{t}</a></div>
+              ))}
+            </div>
+          </div>
+          <div class="info-row">
+            <Icono nombre="reloj" tamano={22} />
+            <div>
+              <div class="lbl">Horario</div>
+              <div class="val">{EMPRESA.horario}</div>
+              <div class="lbl info-sub">Horario de verano</div>
+              <div class="val">{EMPRESA.horarioVerano}</div>
+            </div>
+          </div>
+        </div>
         <div class="info-card">
           <h3>Para darte una respuesta concreta</h3>
           {PASOS_CONTACTO.map((p) => (
@@ -22,9 +52,9 @@ import { CABECERAS, PASOS_CONTACTO } from '../../data/secciones';
             </div>
           ))}
         </div>
-        <Pendiente class="contact-validation" motivo="Falta el correo y colocar dirección, teléfono y horario">
+        <Pendiente class="contact-validation" motivo="Falta el correo electrónico definitivo">
           <strong>Datos pendientes antes de publicar</strong>
-          <p>Correo electrónico y canal real de envío del formulario. La dirección, el teléfono y el horario ya están confirmados; falta colocarlos.</p>
+          <p>Correo electrónico y canal real de envío del formulario.</p>
         </Pendiente>
       </div>
 

@@ -5,12 +5,12 @@ export const EMPRESA = {
   razonSocial: 'SUGARMA, S.L.',
   cif: 'B78011467',
   // Para visitas y entregas.
-  direccion: 'C/ Princesa, s/n, junto a la Academia de la Guardia Civil, 28300 Aranjuez',
+  direccion: 'C/ Princesa, s/n, junto a la Academia de la Guardia Civil, 28300\u00a0Aranjuez',
   // Para el aviso legal.
-  domicilioFiscal: 'Calle Capitán, 97, 28300 Aranjuez',
+  domicilioFiscal: 'Calle Capitán, 97, 28300\u00a0Aranjuez',
   telefonos: ['91 865 75 61', '696 40 71 10'],
   horario: 'Lunes a viernes, de 8:00 a 13:00 y de 15:00 a 18:00',
-  horarioVerano: 'Del 1 de junio al 5 de septiembre: lunes a viernes, de 7:00 a 14:30',
+  horarioVerano: 'Del 1 de junio al 5 de septiembre: lunes a viernes, de 7:00\u00a0a\u00a014:30',
 };
 
 export const META = {
